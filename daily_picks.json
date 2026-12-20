@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T03:05:10.296359+00:00",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T02:50:10.020455+00:00",
   "timeWindow": "숏폼/롱폼 분리",
   "sections": {
     "shorts": {
@@ -16,8 +16,8 @@
           "url": "https://www.youtube.com/watch?v=B9oMNQUVa3k",
           "durationSeconds": 34,
           "durationText": "0:34",
-          "viewCount": 533701,
-          "likeCount": 6217,
+          "viewCount": 549048,
+          "likeCount": 6304,
           "products": [],
           "hashtags": [],
           "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 1분뷰티 메이크업 손민수",
@@ -32,7 +32,7 @@
           "url": "https://www.youtube.com/watch?v=Vik4gGXeNjk",
           "durationSeconds": 18,
           "durationText": "0:18",
-          "viewCount": 127609,
+          "viewCount": 127624,
           "likeCount": 362,
           "products": [],
           "hashtags": [],
@@ -48,27 +48,11 @@
           "url": "https://www.youtube.com/watch?v=duqrSlVqYUU",
           "durationSeconds": 17,
           "durationText": "0:17",
-          "viewCount": 28059,
+          "viewCount": 28169,
           "likeCount": 129,
           "products": [],
           "hashtags": [],
           "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 셀럽의 인생템 메이크업 손민수",
-          "transcriptFetched": false
-        },
-        {
-          "videoId": "V6YldE8aV5M",
-          "title": "아이돌 메이크업템 손민수하기! #추천 #메이크업 #올영 #올리브영 #아이돌",
-          "channelTitle": "홀앙희",
-          "thumbnail": "https://i.ytimg.com/vi/V6YldE8aV5M/mqdefault.jpg",
-          "publishedAt": "2026-11-19T10:16:46Z",
-          "url": "https://www.youtube.com/watch?v=V6YldE8aV5M",
-          "durationSeconds": 36,
-          "durationText": "0:36",
-          "viewCount": 22201,
-          "likeCount": 508,
-          "products": [],
-          "hashtags": [],
-          "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 홀앙희 메이크업 손민수",
           "transcriptFetched": false
         },
         {
@@ -80,11 +64,27 @@
           "url": "https://www.youtube.com/watch?v=SfFwTyla5-o",
           "durationSeconds": 11,
           "durationText": "0:11",
-          "viewCount": 4400,
+          "viewCount": 4413,
           "likeCount": 25,
           "products": [],
           "hashtags": [],
           "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 니니살림 메이크업 손민수",
+          "transcriptFetched": false
+        },
+        {
+          "videoId": "Prr-AHHLOAE",
+          "title": "하루 종일 뽀송한 비누 냄새! 이해리 최애 비누향 향수 공개  #이해리 #태연 #이해리향수 #알마스도브 #도브롤온퍼퓸 #비누향향수 #연예인추천템",
+          "channelTitle": "쏙쏙템즈",
+          "thumbnail": "https://i.ytimg.com/vi/Prr-AHHLOAE/mqdefault.jpg",
+          "publishedAt": "2026-12-07T03:30:28Z",
+          "url": "https://www.youtube.com/watch?v=Prr-AHHLOAE",
+          "durationSeconds": 18,
+          "durationText": "0:18",
+          "viewCount": 3657,
+          "likeCount": 18,
+          "products": [],
+          "hashtags": [],
+          "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 쏙쏙템즈 메이크업 손민수",
           "transcriptFetched": false
         }
       ]
@@ -92,7 +92,24 @@
     "longs": {
       "label": "롱폼",
       "timeWindow": "최근 30일",
-      "videos": []
+      "videos": [
+        {
+          "videoId": "s3HKNybzMBM",
+          "title": "김유정·안유진이 유독 분위기 있어 보이는 이유🧐 이목구비 꽉 채워주는 정석 미인상 메이크업 특징 #GRWM",
+          "channelTitle": "하이예나 Hiyena",
+          "thumbnail": "https://i.ytimg.com/vi/s3HKNybzMBM/mqdefault.jpg",
+          "publishedAt": "2026-11-22T11:37:43Z",
+          "url": "https://www.youtube.com/watch?v=s3HKNybzMBM",
+          "durationSeconds": 1111,
+          "durationText": "18:31",
+          "viewCount": 54379,
+          "likeCount": 660,
+          "products": [],
+          "hashtags": [],
+          "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 하이예나 Hiyena 메이크업 손민수",
+          "transcriptFetched": false
+        }
+      ]
     }
   },
   "videos": [
@@ -105,8 +122,8 @@
       "url": "https://www.youtube.com/watch?v=B9oMNQUVa3k",
       "durationSeconds": 34,
       "durationText": "0:34",
-      "viewCount": 533701,
-      "likeCount": 6217,
+      "viewCount": 549048,
+      "likeCount": 6304,
       "products": [],
       "hashtags": [],
       "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 1분뷰티 메이크업 손민수",
@@ -121,7 +138,7 @@
       "url": "https://www.youtube.com/watch?v=Vik4gGXeNjk",
       "durationSeconds": 18,
       "durationText": "0:18",
-      "viewCount": 127609,
+      "viewCount": 127624,
       "likeCount": 362,
       "products": [],
       "hashtags": [],
@@ -137,27 +154,11 @@
       "url": "https://www.youtube.com/watch?v=duqrSlVqYUU",
       "durationSeconds": 17,
       "durationText": "0:17",
-      "viewCount": 28059,
+      "viewCount": 28169,
       "likeCount": 129,
       "products": [],
       "hashtags": [],
       "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 셀럽의 인생템 메이크업 손민수",
-      "transcriptFetched": false
-    },
-    {
-      "videoId": "V6YldE8aV5M",
-      "title": "아이돌 메이크업템 손민수하기! #추천 #메이크업 #올영 #올리브영 #아이돌",
-      "channelTitle": "홀앙희",
-      "thumbnail": "https://i.ytimg.com/vi/V6YldE8aV5M/mqdefault.jpg",
-      "publishedAt": "2026-11-19T10:16:46Z",
-      "url": "https://www.youtube.com/watch?v=V6YldE8aV5M",
-      "durationSeconds": 36,
-      "durationText": "0:36",
-      "viewCount": 22201,
-      "likeCount": 508,
-      "products": [],
-      "hashtags": [],
-      "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 홀앙희 메이크업 손민수",
       "transcriptFetched": false
     },
     {
@@ -169,11 +170,43 @@
       "url": "https://www.youtube.com/watch?v=SfFwTyla5-o",
       "durationSeconds": 11,
       "durationText": "0:11",
-      "viewCount": 4400,
+      "viewCount": 4413,
       "likeCount": 25,
       "products": [],
       "hashtags": [],
       "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 니니살림 메이크업 손민수",
+      "transcriptFetched": false
+    },
+    {
+      "videoId": "Prr-AHHLOAE",
+      "title": "하루 종일 뽀송한 비누 냄새! 이해리 최애 비누향 향수 공개  #이해리 #태연 #이해리향수 #알마스도브 #도브롤온퍼퓸 #비누향향수 #연예인추천템",
+      "channelTitle": "쏙쏙템즈",
+      "thumbnail": "https://i.ytimg.com/vi/Prr-AHHLOAE/mqdefault.jpg",
+      "publishedAt": "2026-12-07T03:30:28Z",
+      "url": "https://www.youtube.com/watch?v=Prr-AHHLOAE",
+      "durationSeconds": 18,
+      "durationText": "0:18",
+      "viewCount": 3657,
+      "likeCount": 18,
+      "products": [],
+      "hashtags": [],
+      "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 쏙쏙템즈 메이크업 손민수",
+      "transcriptFetched": false
+    },
+    {
+      "videoId": "s3HKNybzMBM",
+      "title": "김유정·안유진이 유독 분위기 있어 보이는 이유🧐 이목구비 꽉 채워주는 정석 미인상 메이크업 특징 #GRWM",
+      "channelTitle": "하이예나 Hiyena",
+      "thumbnail": "https://i.ytimg.com/vi/s3HKNybzMBM/mqdefault.jpg",
+      "publishedAt": "2026-11-22T11:37:43Z",
+      "url": "https://www.youtube.com/watch?v=s3HKNybzMBM",
+      "durationSeconds": 1111,
+      "durationText": "18:31",
+      "viewCount": 54379,
+      "likeCount": 660,
+      "products": [],
+      "hashtags": [],
+      "postText": "링크를 통해 구매 시 일정 수수료를 지급 받을 수 있습니다.\n\n✺ 하이예나 Hiyena 메이크업 손민수",
       "transcriptFetched": false
     }
   ]
